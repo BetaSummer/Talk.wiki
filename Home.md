@@ -5,7 +5,7 @@
    * html
    * pdf
 
-* 每次提交请记得`README.md`添加记录，格式：
+* 每次提交请记得在`README.md`添加记录，格式：
 
   ```markdown
   [主题](https://betasummer.github.io/Talk/年份/文件名) By [演讲人](演讲人github地址或个人主页)
